@@ -1,8 +1,14 @@
 {
- "lastTs": 1797796800000,
+ "lastTs": 1797811200000,
  "cash": 1000,
  "pos": null,
  "trades": [],
- "risk": {},
+ "risk": {
+  "peak": 1000,
+  "day": 20808,
+  "dayStart": 1000,
+  "halted": false,
+  "dd": 0
+ },
  "chat": 8674910353
 }
