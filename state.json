@@ -3,5 +3,11 @@
  "cash": 1000,
  "pos": null,
  "trades": [],
- "risk": {}
+ "risk": {
+  "peak": 1000,
+  "day": null,
+  "dayStart": 1000,
+  "halted": false,
+  "dd": 0
+ }
 }
