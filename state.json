@@ -1,11 +1,11 @@
 {
- "lastTs": 1798228800000,
+ "lastTs": 1798243200000,
  "cash": 1000,
  "pos": null,
  "trades": [],
  "risk": {
   "peak": 1000,
-  "day": 20812,
+  "day": 20813,
   "dayStart": 1000,
   "halted": false,
   "dd": 0
